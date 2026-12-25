@@ -5,90 +5,117 @@
 
 **Original games • Multimedia applications • Sample tools • Developer libraries**
 
-[![Amiga](https://img.shields.io/badge/Platform-Commodore%20Amiga-3157b7)](https://github.com/boingball?tab=repositories)
-[![itch.io](https://img.shields.io/badge/Play%20my%20games-itch.io-fa5c5c?logo=itchdotio&logoColor=white)](https://boingball.itch.io)
-[![Aminet](https://img.shields.io/badge/Downloads-Aminet-138d75)](https://aminet.net)
+[![Website](https://img.shields.io/badge/Website-boingball.uk-3157b7)](https://boingball.uk)
+[![itch.io](https://img.shields.io/badge/Games-itch.io-fa5c5c?logo=itchdotio&logoColor=white)](https://boingball.itch.io)
+[![YouTube](https://img.shields.io/badge/Videos-YouTube-ff0000?logo=youtube&logoColor=white)](https://www.youtube.com/@bOingball)
 
-*Building software for real Amigas — from the 68000 and stock A1200 to 68060 and PiStorm systems.*
+*Software for real Amigas, from a stock A500 to the 68060 and PiStorm.*
 
 </div>
 
 ---
 
-## ⛳ Featured release: MinTeeGolf
+## 🎅 New for Christmas: Santa Runner
 
-**[⛳ MinTeeGolf — Play 3D Crazy Golf for the Amiga →](https://boingball.itch.io/minteegolf)**
+[![Santa Runner](assets/santa-runner.png)](https://boingball.itch.io/santa-runner)
 
-**18 holes of colourful, polygonal 3D crazy golf.** Windmills, teleporters, bumpers, tricky obstacles, AI competitors and up to four local players. Includes builds for classic 68000 machines, A1200-era systems and accelerated Amigas.
+**Santa's late! Run, jump, duck and fly him all the way to the North Pole.** Seven snowy lands, a sleigh to ride and a tunnel in colour depth, on any Amiga from a 1 MB A500.
 
-**[▶ Download / play MinTeeGolf on itch.io](https://boingball.itch.io/minteegolf)**
+**[▶ Get Santa Runner on itch.io](https://boingball.itch.io/santa-runner)**
 
 ## 🎮 Games
 
-| Game | Description | Link |
-| --- | --- | --- |
-| **MinTeeGolf** | 3D crazy golf on classic Amiga hardware; 18 holes and local multiplayer. | [itch.io](https://boingball.itch.io/minteegolf) |
-| **AmiKart** | Low-poly kart racer with AI opponents, power-ups and LAN multiplayer; playable prototype. | Coming soon |
-| **AmiSports** | Ten-sport Amiga party game with customisable Ami characters. **Alpha 1 is available to play!** | [Get Alpha 1 on itch.io](https://boingball.itch.io/amisports) |
-| **GeoDash** | Fast-paced, rhythm-inspired arcade game. *In development.* | Coming soon |
-| **The Machine** | Original Amiga game project. *In development.* | Coming soon |
-| **AmiCraft** | Voxel world building and LAN adventures. *Private family project; not publicly released.* | — |
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://boingball.itch.io/themachine"><img src="assets/themachine.webp" alt="The Machine" width="252"></a><br>
+<b><a href="https://boingball.itch.io/themachine">The Machine</a></b><br>
+<sub>110 contraption puzzles, a sandbox and an editor. A500 and A1200 editions.</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://boingball.itch.io/amipool"><img src="assets/amipool.webp" alt="AmiPool" width="252"></a><br>
+<b><a href="https://boingball.itch.io/amipool">AmiPool</a></b><br>
+<sub>Real-time 3D pool with proper spin, computer opponents and LAN play. Free demo.</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://boingball.itch.io/geoblaster"><img src="assets/geoblaster.webp" alt="GeoBlaster" width="252"></a><br>
+<b><a href="https://boingball.itch.io/geoblaster">GeoBlaster</a></b><br>
+<sub>Neon arena shooting on a grid that bends around you, from a stock A500 up.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://boingball.itch.io/amisports"><img src="assets/amisports.webp" alt="AmiSports" width="252"></a><br>
+<b><a href="https://boingball.itch.io/amisports">AmiSports</a></b><br>
+<sub>Ten sports, your own custom Amis, party mode and LAN matches.</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://boingball.itch.io/minteegolf"><img src="assets/minteegolf.webp" alt="MinTeeGolf" width="252"></a><br>
+<b><a href="https://boingball.itch.io/minteegolf">MinTeeGolf</a></b><br>
+<sub>18 holes of 3D crazy golf for one to four players.</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://boingball.itch.io/geodash"><img src="assets/geodash.webp" alt="GeoDash" width="252"></a><br>
+<b><a href="https://boingball.itch.io/geodash">GeoDash</a></b><br>
+<sub>A one-button neon runner with eleven courses and a level editor. Early access.</sub>
+</td>
+</tr>
+</table>
 
-## 🏅 AmiSports — Alpha 1
+**MinTeeGolf gets about a bit.** Play it [in your browser](https://boingball.itch.io/minteegolf-web), on the [ZX Spectrum 128K and Next](https://boingball.itch.io/minteegolf-zx) or on the [Mega Drive](https://boingball.itch.io/minteegolf-md), or try the 18 festive holes of [MinTeeGolf XMAS](https://boingball.itch.io/minteegolf-xmas).
 
-[![AmiSports Alpha 1 title screen](assets/amisports-alpha1-title.png)](https://boingball.itch.io/amisports)
+**On the way:** AmiKart, a low-poly kart racer with LAN play, and AmiCraft, a voxel world to build in.
 
-**Ten sports, character creation and party play on the Amiga.** Alpha 1 is available to try on itch.io.
+## 🎵 Applications
 
-| Event selection | Stock A1200 presentation |
-| --- | --- |
-| ![AmiSports event selection](assets/amisports-alpha1-events.png) | ![AmiSports stock A1200](assets/amisports-alpha1-stock.png) |
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://boingball.itch.io/mintvid"><img src="assets/mintvid.webp" alt="MintVID" width="252"></a><br>
+<b><a href="https://boingball.itch.io/mintvid">MintVID</a></b><br>
+<sub>Local video, YouTube, Twitch and IPTV on AGA, RTG and PiStorm.<br><a href="https://github.com/boingball/MintVID">Source</a> · <a href="https://aminet.net/package/gfx/show/MintVID">Aminet</a></sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://boingball.itch.io/mintamp"><img src="assets/mintamp.webp" alt="MintAMP" width="252"></a><br>
+<b><a href="https://boingball.itch.io/mintamp">MintAMP</a></b><br>
+<sub>MP3, AAC, FLAC, Ogg, WMA and internet radio, straight through Paula.<br><a href="https://github.com/boingball/MintAMP">Source</a> · <a href="https://aminet.net/package/mus/play/MintAMP">Aminet</a></sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://boingball.itch.io/mintprint"><img src="assets/mintprint.webp" alt="MintPRINT" width="252"></a><br>
+<b><a href="https://boingball.itch.io/mintprint">MintPRINT</a></b><br>
+<sub>Print from Amiga programs to modern AirPrint and IPP printers.<br><a href="https://github.com/boingball/MintPRINT">Source</a> · <a href="https://aminet.net/package/driver/print/MintPRINT">Aminet</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://boingball.itch.io/mintscan"><img src="assets/mintscan.webp" alt="MintSCAN" width="252"></a><br>
+<b><a href="https://boingball.itch.io/mintscan">MintSCAN</a></b><br>
+<sub>Scan from a network scanner straight to your Amiga.<br><a href="https://github.com/boingball/MintSCAN">Source</a> · <a href="https://aminet.net/package/gfx/misc/MintSCAN">Aminet</a></sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://boingball.itch.io/wavconvert4amiga"><img src="assets/wavconvert.webp" alt="WavConvert4Amiga" width="252"></a><br>
+<b><a href="https://boingball.itch.io/wavconvert4amiga">WavConvert4Amiga</a></b><br>
+<sub>A Windows sample editor for Amiga and ProTracker sounds. I use it for my own games.<br><a href="https://github.com/boingball/WavConvert4Amiga">Source</a></sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://boingball.itch.io/phosphor"><img src="assets/phosphor.webp" alt="Phosphor" width="252"></a><br>
+<b><a href="https://boingball.itch.io/phosphor">Phosphor</a></b><br>
+<sub>See real retro hardware on Windows through a capture device, with a CRT look.<br><a href="https://github.com/boingball/phosphor">Source</a></sub>
+</td>
+</tr>
+</table>
 
-**[▶ Try AmiSports Alpha 1 on itch.io](https://boingball.itch.io/amisports)**
+## 🛠️ For developers
 
-## 🎵 Mint applications
+- **[curl for AmigaOS](https://github.com/boingball/curl):** my port of modern curl for classic Amigas. I'm also credited in [curl's own contributor list](https://github.com/curl/curl/blob/master/.mailmap).
+- **[AmiLAN](https://github.com/boingball/AmiLAN):** a C library for network games, with TCP, UDP, finding other players and optional compression. It grew out of the code in my own LAN games.
+- **Ami3D:** the software 3D engine behind MinTeeGolf and other games. Not public yet.
 
-Modern-day features for classic Commodore hardware.
+## 🧪 More to explore
 
-| Application | Highlights | Project |
-| --- | --- | --- |
-| **MintAMP** | MP3, AAC, FLAC, Ogg Vorbis, WMA, WAV, IFF and internet radio; GadTools and ReAction interfaces. | [Source](https://github.com/boingball/MintAMP) |
-| **MintVID** | Local video playback, YouTube, IPTV and HLS streaming with ECS, AGA and RTG support. | [Source](https://github.com/boingball/MintVID) |
-| **MintPRINT** | IPP network printing through the Amiga's standard printer system. | [Source](https://github.com/boingball/MintPRINT) · [Aminet](https://aminet.net/package/driver/print/MintPRINT) |
-| **MintSCAN** | Network scanner utility for supported eSCL/AirScan devices. | [Source](https://github.com/boingball/MintSCAN) |
-| **MintREMOTE** | Remote desktop access experimentation for classic Amiga. *Alpha.* | [Source](https://github.com/boingball/MintREMOTE) |
-
-## 🎚️ Featured utility: WavConvert4Amiga
-
-[![WavConvert4Amiga sample editor](https://raw.githubusercontent.com/boingball/WavConvert4Amiga/master/wc4a-gui-1.5.jpg)](https://github.com/boingball/WavConvert4Amiga)
-
-**A Windows sample conversion and editing toolkit built with classic Amiga audio in mind — and one I use myself when preparing sounds for my Amiga games.**
-
-Convert WAV and MP3 sources into **8-bit mono** samples; tune for **PAL/NTSC ProTracker notes**; edit waveforms and loop points; export **WAV and IFF-8SVX**; and experiment with audio effects, recording and batch conversion queues.
-
-**[Explore WavConvert4Amiga →](https://github.com/boingball/WavConvert4Amiga)**
-
-## 🌐 Featured port: curl for AmigaOS
-
-**Bringing modern curl back to classic AmigaOS.** My AmigaOS porting work makes this widely used command-line transfer tool available to the Amiga community again — another building block for modern network-capable software on vintage hardware.
-
-I'm also credited as a contributor in curl's upstream repository. See the [upstream contributor mapping](https://github.com/curl/curl/blob/master/.mailmap) and [curl's project site](https://curl.se/).
-
-**[Explore my Amiga curl port →](https://github.com/boingball/curl)**
-
-## 🛠️ Engines and libraries
-
-> Build it once, prove it in a real game, then reuse it.
-
-| Library | Purpose | Availability |
-| --- | --- | --- |
-| **Ami3D** | Software polygon renderer and reusable 3D game foundations, used by MinTeeGolf and other projects. | Private development |
-| **[AmiLAN](https://github.com/boingball/AmiLAN)** | Reusable C network library with non-blocking TCP/UDP, host connections, UDP discovery and optional compression. | Open source |
-| **Ami2D** | Planned reusable 2D game framework following work on GeoDash. | On the drawing board |
-
-## 🧪 Other projects
-
-More Amiga experiments and utilities include **[Amiga Minesweeper](https://github.com/boingball/AmIgaMinesweeper)** and **[adate](https://github.com/boingball/adate)**. I also build IT, networking and PowerShell tools.
+- **Amiga:** [RoboVac Rescue](https://github.com/boingball/robovac-rescue), [Amiga Minesweeper](https://github.com/boingball/AmIgaMinesweeper), [adate](https://github.com/boingball/adate) and my [3D experiments](https://github.com/boingball/amiga-3d-experiments)
+- **Music:** [Midi2SID](https://github.com/boingball/Midi2SID) for the Commodore 64 and [Midi2AY](https://github.com/boingball/Midi2AY) for the ZX Spectrum
+- **IT and networking:** [DB Network Scanner](https://github.com/boingball/DB-Network-Scanner) and my [PowerShell scripts](https://github.com/boingball/Powershell-Scripts)
 
 **[Browse all public repositories →](https://github.com/boingball?tab=repositories)**
 
@@ -102,6 +129,6 @@ I develop with AI-assisted coding and a lot of real-hardware testing, profiling 
 
 **Made for the Amiga community.**
 
-[Games on itch.io](https://boingball.itch.io) · [Open-source projects](https://github.com/boingball?tab=repositories)
+[boingball.uk](https://boingball.uk) · [Games on itch.io](https://boingball.itch.io) · [Videos](https://www.youtube.com/@bOingball)
 
 </div>
